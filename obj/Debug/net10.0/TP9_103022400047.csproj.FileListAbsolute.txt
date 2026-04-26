@@ -1,0 +1,16 @@
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\covid_config.json
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\TP9_103022400047.exe
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\TP9_103022400047.deps.json
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\TP9_103022400047.runtimeconfig.json
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\TP9_103022400047.dll
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\bin\Debug\net10.0\TP9_103022400047.pdb
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.AssemblyInfoInputs.cache
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.AssemblyInfo.cs
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.csproj.CoreCompileInputs.cache
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.sourcelink.json
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.dll
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\refint\TP9_103022400047.dll
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.pdb
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\TP9_103022400047.genruntimeconfig.cache
+C:\Users\nashb\source\repos\TP9_103022400047\TP9_103022400047\obj\Debug\net10.0\ref\TP9_103022400047.dll

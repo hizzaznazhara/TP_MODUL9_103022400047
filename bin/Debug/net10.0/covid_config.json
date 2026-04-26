@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace TP9_103022400047
+{
+    class covid_config
+  {
+    "satuan_suhu": "celcius",
+    "batas_hari_demam": 14,
+    "pesan_ditolak": "Anda tidak diperbolehkan masuk ke dalam gedung ini",
+    "pesan_diterima": "Anda dipersilahkan untuk masuk ke dalam gedung ini"
+  }
+}
